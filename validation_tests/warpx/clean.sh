@@ -1,2 +1,3 @@
 #!/bin/bash
-echo "Internal Spack test. No clean step required."
+
+rm -rf diags warpx_used_inputs
