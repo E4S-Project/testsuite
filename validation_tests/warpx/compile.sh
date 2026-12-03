@@ -1,2 +1,3 @@
 #!/bin/bash -e
-echo "Internal Spack test. No build step required."
+
+echo "No compilation needed."
