@@ -2,4 +2,6 @@
 
 . ./setup.sh
 
-echo "Skipped Compilation. Using internal spack tests."
+mkdir build && cd build
+cmake ..
+cmake --build .

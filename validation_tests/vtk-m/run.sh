@@ -2,4 +2,7 @@
 
 . ./setup.sh
 
-spackTestRun $VTK_M_HASH
+set -x
+
+cd build
+./VTKmQuickStart ../test.vtk
