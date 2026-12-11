@@ -2,7 +2,7 @@
 
 THISDIR=$(basename "$PWD")
 
-if ! python3 -c "import importlib.util, sys; sys.exit(0 if importlib.util.find_spec('bionemo') else 1)"; then
+if ! python3 -c "import importlib.util, sys; sys.exit(0 if importlib.util.find_spec('bionemo_ir') else 1)"; then
     echo "bionemo not installed."
     export SPACK_LOAD_RESULT=215
 else

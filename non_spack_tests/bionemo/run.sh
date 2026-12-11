@@ -5,4 +5,4 @@ set -x
 
 THISDIR=$(basename "$PWD")
 
-python3 ./bionemo-cpu.py
+python3 ./boltz2.py
