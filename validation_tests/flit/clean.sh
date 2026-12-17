@@ -1,4 +1,4 @@
 #!/bin/bash 
-rm -f *.o *.log tmp.*
+rm -f *.o  tmp.*
 rm -rf tmpdir.*
 

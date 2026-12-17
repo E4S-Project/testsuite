@@ -1,2 +1,2 @@
 #!/bin/bash -e
-rm -f tmp.* *.log
+rm -f tmp.* 

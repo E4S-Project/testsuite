@@ -1,3 +1,3 @@
 #!/bin/bash 
-rm -f *.o *.log tmp.* caliper
+rm -f *.o tmp.* caliper
 
